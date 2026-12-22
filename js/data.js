@@ -594,10 +594,10 @@ const RELEASES = [
     category: "other",
     game: "beamng",
     version: "0.1",
-    date: "2026-012-21",
+    date: "2026-12-21",
     dateDisplay: "December 2026",
     featured: false,
-    placeholder: true,
+    placeholder: false,
     thumbnail: "assets/releasethumbs/SlooCamSuite.jpeg",
     shortDescription: "All in one camera suite for creators in Beamng",
     description:
