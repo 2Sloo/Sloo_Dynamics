@@ -605,7 +605,7 @@ const RELEASES = [
     whatsIncluded: ["Camera Suite .Zip File"],
     recommendedFor: ["Creators" , "Editors", "Cinematographers"],
     installation:
-      "1. Download the Mod https://www.beamng.com/resources/enhanced-chase-camera.29131/ \n2. Look at screenshot for settings. ",
+  "1. Download Mod\n2. Put .Zip file into BeamNG \"Mods\" Folder",
     tags: ["camera", "cinematography"],
     links: {
       modsfire: "#",
