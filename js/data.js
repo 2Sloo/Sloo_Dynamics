@@ -615,7 +615,7 @@ const RELEASES = [
    // Example: images: ["assets/releaseimages/shot1.jpg", "assets/releaseimages/shot2.jpg"],
     images: [],
     blurImagesUntilRelease: true,
-      releaseAt: "",
+      releaseAt: "2026-12-24T00:00:00",
     videos: {
       tutorial: "",
       showcase: "",
