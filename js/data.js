@@ -586,6 +586,45 @@ const RELEASES = [
    
 
 
+   // Beamng Sloo Camera Suite
+
+   {
+    id: "2sloo-camera-suite-for-beamng",
+    title: "2Sloo Camera Suite For Beamng",
+    category: "other",
+    game: "beamng",
+    version: "0.1",
+    date: "2026-012-21",
+    dateDisplay: "December 2026",
+    featured: false,
+    placeholder: true,
+    thumbnail: "assets/releasethumbs/SlooCamSuite.jpeg",
+    shortDescription: "All in one camera suite for creators in Beamng",
+    description:
+      "Sloo Camera Suite is an advanced automotive cinematography tool for BeamNG.drive, designed to make capturing cinematic car footage effortless. Featuring customizable camera movements, dynamic tracking, orbit shots, close-up details, and realistic handheld perspectives, it gives users complete creative control over how they film their vehicles. Create, customize, save, and replay professional style camera shots with just a few clicks.",
+    whatsIncluded: ["Camera Suite .Zip File"],
+    recommendedFor: ["Creators" , "Editors", "Cinematographers"],
+    installation:
+      "1. Download the Mod https://www.beamng.com/resources/enhanced-chase-camera.29131/ \n2. Look at screenshot for settings. ",
+    tags: ["camera", "cinematography"],
+    links: {
+      modsfire: "#",
+      mediafire: "#",
+      googledrive: "#",
+    },
+   // Example: images: ["assets/releaseimages/shot1.jpg", "assets/releaseimages/shot2.jpg"],
+    images: [],
+    blurImagesUntilRelease: true,
+      releaseAt: "",
+    videos: {
+      tutorial: "",
+      showcase: "",
+    },
+    changelog: [
+      { version: "0.1", date: "December 2026", notes: ["Private Alpha Testing"] },
+    ],
+  },
+
 // PASTE BEFORE THIS
    
    ];
