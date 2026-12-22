@@ -597,7 +597,7 @@ const RELEASES = [
     date: "2026-12-21",
     dateDisplay: "December 2026",
     featured: false,
-    placeholder: false,
+    placeholder: true,
     thumbnail: "assets/releasethumbs/SlooCameraSuiteLandscape.jpeg",
     shortDescription: "All in one camera suite for creators in Beamng",
     description:
@@ -615,7 +615,7 @@ const RELEASES = [
    // Example: images: ["assets/releaseimages/shot1.jpg", "assets/releaseimages/shot2.jpg"],
     images: [],
     blurImagesUntilRelease: true,
-      releaseAt: "2026-12-24T00:00:00",
+      releaseAt: "2026-12-24T00:00:00-07:00",
     videos: {
       tutorial: "",
       showcase: "",
