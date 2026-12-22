@@ -601,7 +601,7 @@ const RELEASES = [
     thumbnail: "assets/releasethumbs/SlooCameraSuiteLandscape.jpeg",
     shortDescription: "All in one camera suite for creators in Beamng",
     description:
-      "Sloo Camera Suite is an advanced automotive cinematography tool for BeamNG.drive, designed to make capturing cinematic car footage effortless. Featuring customizable camera movements, dynamic tracking, orbit shots, close-up details, and realistic handheld perspectives, it gives users complete creative control over how they film their vehicles. Create, customize, save, and replay professional style camera shots with just a few clicks.",
+      "Sloo Camera Suite is an advanced automotive cinematography tool for BeamNG.drive, designed to make capturing cinematic car footage effortless. Featuring over 111 customizable camera movements, dynamic tracking, orbit shots, close-up details, and realistic handheld perspectives, it gives users complete creative control over how they film their vehicles. Create, customize, save, and replay professional style camera shots with just a few clicks.",
     whatsIncluded: ["Camera Suite .Zip File"],
     recommendedFor: ["Creators" , "Editors", "Cinematographers"],
     installation:
