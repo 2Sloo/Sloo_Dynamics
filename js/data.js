@@ -618,7 +618,7 @@ const RELEASES = [
       releaseAt: "2026-12-25T00:00:00-07:00",
     videos: {
       tutorial: "",
-      showcase: "assets/releasevideos/sloocamerasuiteteaser1",
+      showcase: "assets/releasevideos/sloocamerasuiteteaser1.mp4",
     },
     changelog: [
       { version: "0.1", date: "December 2026", notes: ["Alpha Release. Includes basic features. More features will be added in the future from suggestions and my self."] },

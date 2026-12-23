@@ -428,12 +428,11 @@ function initReleaseGallery() {
 }
 
 function videoEmbedHtml(label, url) {
+  if (!url || typeof url !== "string") return "";
+
   const embed = youtubeEmbedUrl(url);
-  if (!embed) return "";
-  return `
-    <div class="video-embed">
-      <span class="video-label">${label}</span>
-      <div class="video-frame">
+  const media = embed
+    ? `
         <iframe
           src="${embed}"
           title="${label} video"
@@ -441,6 +440,24 @@ function videoEmbedHtml(label, url) {
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
           allowfullscreen
         ></iframe>
+      `
+    : `
+        <video
+          controls
+          playsinline
+          preload="metadata"
+          title="${label} video"
+        >
+          <source src="${escapeHtml(url)}" type="video/mp4">
+          Your browser does not support HTML video.
+        </video>
+      `;
+
+  return `
+    <div class="video-embed">
+      <span class="video-label">${label}</span>
+      <div class="video-frame">
+        ${media}
       </div>
     </div>
   `;
