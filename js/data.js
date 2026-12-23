@@ -613,12 +613,12 @@ const RELEASES = [
       googledrive: "#",
     },
    // Example: images: ["assets/releaseimages/shot1.jpg", "assets/releaseimages/shot2.jpg"],
-    images: ["assets/releaseimages/sloocamerasuiteteaser.png"],
-    blurImagesUntilRelease: true,
+    images: [],
+    blurImagesUntilRelease: false,
       releaseAt: "2026-12-25T00:00:00-07:00",
     videos: {
       tutorial: "",
-      showcase: "",
+      showcase: "assets/releasevideos/sloocamerasuiteteaser1",
     },
     changelog: [
       { version: "0.1", date: "December 2026", notes: ["Alpha Release. Includes basic features. More features will be added in the future from suggestions and my self."] },
