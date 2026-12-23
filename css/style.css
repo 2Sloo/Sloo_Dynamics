@@ -1073,7 +1073,13 @@ p { margin: 0 0 1em; color: var(--text-dim); }
 @media (min-width: 640px) {
   .video-grid { grid-template-columns: repeat(2, 1fr); }
 }
-.video-embed { display: flex; flex-direction: column; gap: 8px; }
+.video-embed {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 320px;
+  width: 100%;
+}
 .video-label {
   font-family: var(--font-mono);
   font-size: 11px;
