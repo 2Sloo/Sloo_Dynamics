@@ -1096,10 +1096,12 @@ p { margin: 0 0 1em; color: var(--text-dim); }
   border-radius: var(--radius-lg);
   overflow: hidden;
 }
-.video-frame iframe {
+
+.video-frame video {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
-  border: 0;
+  object-fit: contain;
+  background: #000;
 }
